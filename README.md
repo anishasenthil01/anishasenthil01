@@ -116,9 +116,10 @@ Exploring the integration of Artificial Intelligence into cybersecurity:
 
 ## GitHub Statistics
 
+## GitHub Statistics
+
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=anishasenthil01&show_icons=true&theme=default&hide_border=true" height="160" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=anishasenthil01&layout=compact&theme=default&hide_border=true" height="160" />
 </p>
 ---
 
