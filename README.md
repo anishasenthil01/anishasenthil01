@@ -20,7 +20,9 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 
 ## 🛠️ Skills & Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode](https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode" />
+</p>
 
 **Security Tools:** Wireshark · Nmap · Wazuh
 
