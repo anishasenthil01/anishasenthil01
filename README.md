@@ -1,262 +1,151 @@
-# 👋 Hi, I'm Anisha Senthilkumar
+# Hello 👋 I'm Anisha Senthilkumar
 
-### Cybersecurity Student | SOC Analyst | AI Security | Security Engineering
-
-I'm a Computer Science and Engineering student specializing in Cyber Security, passionate about building practical skills through hands-on labs, security research, CTF challenges, and real-world problem solving.
-
-My interests include SOC Operations, Network Security, Digital Forensics, AI Security, and Security Engineering. I believe in learning by doing, documenting my findings, and continuously improving my technical skills.
+### Cybersecurity Student | SOC Analyst | AI Security
 
 ---
 
-## 🎯 Areas of Interest
+## 🚀 About Me
 
-- Security Operations Center (SOC)
-- Network and Endpoint Security
-- Digital Forensics
-- AI & LLM Security
-- Security Research
-- Vulnerability Analysis
-- Threat Detection and Incident Investigation
-- CTF Challenges
+I'm a Computer Science and Engineering student specializing in Cyber Security, interested in building practical security solutions and understanding how systems can be protected against cyber threats.
 
----
+I enjoy learning through hands-on labs, security research, CTF challenges, and real-world problem solving.
 
-## 🧠 Technical Skills
+My focus is on developing strong foundations in **SOC Operations, Network Security, Digital Forensics, and AI Security**.
 
-| Category | Technologies / Concepts |
-|---|---|
-| Operating Systems | Linux, Windows |
-| Networking | TCP/IP, HTTP, ICMP, OSI Model, Subnetting |
-| Security Tools | Wireshark, Nmap, Wazuh |
-| Programming | Python, Bash |
-| Version Control | Git, GitHub |
-| Security Domains | SOC, Network Security, Digital Forensics, Security Monitoring |
-| Currently Exploring | AI Security, SQL, OSINT, Vulnerability Research |
+📍 **Location:** Tiruppur, Tamil Nadu, India
+🎓 **Institution:** Rathinam Technical Campus
+🎯 **Focus:** Cybersecurity | SOC | AI Security | Security Engineering
 
 ---
 
-# 💼 Cybersecurity Portfolio
+## 🛠️ Skills & Tools
 
-This portfolio documents my learning journey, hands-on experience, technical experiments, and problem-solving work.
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode](https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode)" /> \</p>
 
-## 1. 🌐 Networking Fundamentals
+**Security Tools:** Wireshark · Nmap · Wazuh
 
-Concepts and notes covering computer networking and communication protocols.
+**Core Concepts:** TCP/IP · HTTP · ICMP · OSI Model · Linux Security · Log Analysis
 
-- Networking Basics
-- OSI and TCP/IP Models
-- IP Addressing and Subnetting
-- Network Devices and Protocols
-- TCP, UDP, HTTP, ICMP
-- DNS, DHCP and Routing
+---
 
-📁 Repository: [Networking Fundamentals – Add Repository Link]
+## 📂 My Cybersecurity Portfolio
 
-## 2. 🔬 Networking Practicals & Labs
+A collection of my technical notes, practical exercises, projects, and security research.
 
-Hands-on network analysis and packet investigation exercises.
+### 🌐 Networking
 
-- ICMP Packet Analysis
-- TCP Three-Way Handshake
-- Packet Capture and Analysis
-- Protocol Investigation
-- Network Traffic Observation
+- Networking Fundamentals
+- Network Protocols & Concepts
+- Networking Practical Labs
+- Packet Analysis & Investigation
 
-📁 [Network Traffic Analysis](https://github.com/anishasenthil01/Network-Traffic-Analysis)
+### 🔐 Cybersecurity
 
-## 3. 🛡️ Security Notes & Fundamentals
+- Security Fundamentals & Notes
+- Linux and Windows Security
+- SOC & Security Monitoring
+- Digital Forensics Practicals
 
-My technical notes on cybersecurity concepts and security principles.
+### 💻 Programming & Database
 
-- CIA Triad
-- Authentication and Authorization
-- Access Control and Least Privilege
-- Linux Security
-- Windows Security
-- Security Monitoring
-- Threat Detection
-- Incident Response Fundamentals
-
-📁 Repository: [Security Notes – Add Repository Link]
-
-## 4. ⚙️ Hands-on Practicals & Labs
-
-Practical exercises focused on applying security concepts using real tools.
-
-- Linux Permission Auditing
-- Process Monitoring
-- File Integrity Monitoring
-- Log Analysis
-- Digital Forensics
-- Security Tool Experiments
-
-📁 Related repositories:
-
-- [Digital Forensics](https://github.com/anishasenthil01/Digital-Forensics)
-- [Linux System Monitor](https://github.com/anishasenthil01/linux-system-monitor)
-- [Permission Lockdown](https://github.com/anishasenthil01/permission-lockdown)
-
-## 5. 🏁 CTF Challenges & Writeups
-
-Documenting my CTF journey, challenge-solving methods, tools, and technical learnings.
-
-**Challenge categories:**
-- Digital Forensics
-- OSINT
-- Cryptography
-- Linux Challenges
-- Web Security
-- Miscellaneous Challenges
-
-**Platforms and practice:**
-- OverTheWire Bandit
-- PicoCTF
-- Other CTF competitions
-
-📁 [OverTheWire Bandit Writeups](https://github.com/anishasenthil01/OverTheWire-Bandit)
-
-## 6. 💻 SQL & Database Practicals
-
-Learning database concepts and practising SQL queries.
-
+- Python Programming
+- Bash Scripting
 - SQL Fundamentals
-- Database Concepts
-- DDL, DML and DQL
-- Joins and Subqueries
-- Constraints
-- Database Security Basics
+- SQL Practical Exercises
 
-📁 Repository: [SQL Practicals – Add Repository Link]
+### 🎯 CTF & Security Research
 
-## 7. 🚀 Cybersecurity Projects
+- CTF Challenge Writeups
+- Digital Forensics Challenges
+- OSINT Research
+- Cryptography Challenges
+- Vulnerability Research & Writeups
 
-Practical projects developed to explore security monitoring, automation, and system security.
+### 🤖 AI & Innovation
 
-- Network Traffic Analysis
-- Linux System Monitoring
-- Linux Permission Auditing
-- Security Monitoring with Wazuh
-- Python and Bash Automation
-
-📁 Explore my repositories through the Projects section below.
-
-## 8. 🏆 Hackathons & Innovation Projects
-
-Ideas, prototypes, and solutions developed during hackathons and technical competitions.
-
-- Problem Statement Analysis
-- Cybersecurity Innovation
+- AI in Cybersecurity
 - AI-powered Security Solutions
-- Project Documentation
-- Technical Presentations and Demos
+- AI-related Problem Solving
+- Hackathon Projects
+- Security Automation
 
-**Participation and activities:**
-- Smart India Hackathon 2025
-- Odoo Hackathon
+### 🏆 Achievements
 
-📁 Repository: [Hackathon Projects – Add Repository Link]
-
-## 9. 📜 Certifications & Achievements
-
-A record of completed courses, certifications, technical training, and achievements.
-
-- Cybersecurity Courses
+- Certifications
 - Technical Training
-- CTF Achievements
 - Hackathon Participation
-- Professional Development
+- Competition Achievements
 
-📁 Repository: [Certificates & Achievements – Add Repository Link]
+### 🌍 Real-World Problem Solving
 
-## 10. 🌍 Real-World Problems Solved
-
-Documenting technical problems, investigation approaches, and solutions.
-
-Each writeup aims to include:
-
-- Problem Description
-- Root Cause Analysis
-- Investigation Process
-- Tools and Technologies
-- Solution Implemented
-- Testing and Results
-- Key Learnings
-
-📁 Repository: [Problem-Solving Writeups – Add Repository Link]
-
-## 11. 🤖 AI & Cybersecurity Solutions
-
-Exploring how Artificial Intelligence can support cybersecurity operations and security engineering.
-
-- AI-assisted Threat Detection
-- AI-powered SOC Workflows
-- Security Log Analysis
-- Machine Learning Fundamentals
-- AI-based Anomaly Detection
-- LLM Security
-- AI Security Research
-
-📁 Repository: [AI & Cybersecurity – Add Repository Link]
-
-## 12. 🔎 Vulnerability Research & Writeups
-
-Documenting security research and vulnerability analysis in authorized lab environments.
-
-- Vulnerability Identification
-- Root Cause Analysis
-- Security Impact Assessment
-- Proof of Concept in Safe Labs
-- Remediation Recommendations
-- Retesting and Verification
-
-All testing and demonstrations are performed in authorized environments.
-
-📁 Repository: [Vulnerability Research – Add Repository Link]
+- Problem Identification
+- Technical Investigation
+- Solution Development
+- Testing & Documentation
 
 ---
 
-## 🧰 Tools & Technologies
+## ⭐ Featured Projects
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode" />
-</p>
+### Network Traffic Analysis
 
-**Security Tools:** Wireshark | Nmap | Wazuh
+[Repository](https://github.com/anishasenthil01/Network-Traffic-Analysis)
+
+Practical network packet analysis, protocol investigation, and traffic observations.
+
+### Digital Forensics Lab
+
+[Repository](https://github.com/anishasenthil01/Digital-Forensics)
+
+Hands-on digital forensics exercises covering file identification, metadata, and file analysis.
+
+### Linux System Monitor
+
+[Repository](https://github.com/anishasenthil01/linux-system-monitor)
+
+A Bash-based project for monitoring Linux processes and system activity.
+
+### Permission Lockdown
+
+[Repository](https://github.com/anishasenthil01/permission-lockdown)
+
+A Linux security project focused on file permissions and permission auditing.
+
+### OverTheWire Bandit
+
+[Repository](https://github.com/anishasenthil01/OverTheWire-Bandit)
+
+Linux-based CTF challenges with practical solutions and learning notes.
 
 ---
 
-## 📚 Currently Learning
+## 📖 Currently Learning
 
 - SOC Operations and SIEM
-- Security Monitoring and Log Analysis
 - Network Security
 - Digital Forensics
-- OSINT and CTF Challenges
+- OSINT and CTF
 - Python Automation
-- AI and LLM Security
-- SQL and Database Fundamentals
-
----
-
-## 📌 Featured Projects
-
-| Project | Description |
-|---|---|
-| [Digital Forensics](https://github.com/anishasenthil01/Digital-Forensics) | Hands-on digital forensics labs and writeups |
-| [Network Traffic Analysis](https://github.com/anishasenthil01/Network-Traffic-Analysis) | Network packet analysis and protocol investigation |
-| [Linux System Monitor](https://github.com/anishasenthil01/linux-system-monitor) | Linux process monitoring using Bash |
-| [Permission Lockdown](https://github.com/anishasenthil01/permission-lockdown) | Linux permission auditing and security |
-| [OverTheWire Bandit](https://github.com/anishasenthil01/OverTheWire-Bandit) | Linux-based CTF challenge writeups |
+- AI & LLM Security
+- Vulnerability Analysis
 
 ---
 
 ## 🤝 Connect With Me
 
-- **GitHub:** [anishasenthil01](https://github.com/anishasenthil01)
-- **LinkedIn:** [Add Your LinkedIn Profile URL]
+\<p align="left">
+&#x20; \<a href="[https://github.com/anishasenthil01](https://github.com/anishasenthil01)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="YOUR_LINKEDIN_URL">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-### 🌱 Learning. Building. Investigating. Improving.
-
-*Focused on developing practical cybersecurity skills and building solutions that make systems more secure.*
+\<p align="center">
+&#x20; \<b>Learn • Practice • Investigate • Build\</b>
+&#x20; \<br/>
+&#x20; \<i>Building my journey in Cybersecurity, one project at a time.\</i>
+\</p>
