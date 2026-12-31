@@ -135,19 +135,19 @@ Linux-based CTF challenges with practical solutions and learning notes.
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/anishasenthil01](https://github.com/anishasenthil01)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://github.com/anishasenthil01">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>Learn • Practice • Investigate • Build\</b>
-&#x20; \<br/>
-&#x20; \<i>Building my journey in Cybersecurity, one project at a time.\</i>
-\</p>
+<p align="center">
+  <b>Learn • Practice • Investigate • Build</b>
+  <br/>
+  <i>Building my journey in Cybersecurity, one project at a time.</i>
+</p>
