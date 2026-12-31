@@ -109,7 +109,9 @@ Exploring the integration of Artificial Intelligence into cybersecurity:
 ## Tools & Technologies
 
 `Linux` `Windows` `Python` `Bash` `Wireshark` `Nmap` `Wazuh` `Git` `GitHub`
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode" />
+</p>
 ---
 
 ## Connect With Me
