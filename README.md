@@ -112,15 +112,7 @@ Exploring the integration of Artificial Intelligence into cybersecurity:
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode" />
 </p>
-## GitHub Statistics
 
-## GitHub Statistics
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=anishasenthil01&show_icons=true&theme=default&hide_border=true" height="160" />
-</p>
 ---
 
 ## Connect With Me
