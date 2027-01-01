@@ -19,16 +19,15 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 🎯 **Focus:** Cybersecurity | SOC | AI Security | Security Engineering
 
 ---
-## 📊 GitHub Activity
-## 📊 GitHub Contributions
+## 🛠️ Skills & Tools
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/40916c/anishasenthil01" alt="GitHub Contributions" width="100%">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode" />
 </p>
+
 **Security Tools:** Wireshark · Nmap · Wazuh
 
 **Core Concepts:** TCP/IP · HTTP · ICMP · OSI Model · Linux Security · Log Analysis
-
 ---
 
 ## 📂 My Cybersecurity Portfolio
