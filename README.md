@@ -20,16 +20,11 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 
 ---
 ## 📊 GitHub Activity
+## 📊 GitHub Contributions
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anishasenthil01&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishasenthil01&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
+  <img src="https://ghchart.rshah.org/40916c/anishasenthil01" alt="GitHub Contributions" width="100%">
 </p>
-
-<p align="center">
-  <i>Learning • Building • Contributing</i>
-</p>
-
 **Security Tools:** Wireshark · Nmap · Wazuh
 
 **Core Concepts:** TCP/IP · HTTP · ICMP · OSI Model · Linux Security · Log Analysis
