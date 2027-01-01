@@ -22,12 +22,12 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anishasenthil01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishasenthil01&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=anishasenthil01&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishasenthil01&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
 </p>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode" />
+<p align="center">
+  <i>Learning • Building • Contributing</i>
 </p>
 
 **Security Tools:** Wireshark · Nmap · Wazuh
