@@ -45,37 +45,13 @@ A collection of my technical notes, practical exercises, projects, and security 
 
 ## ⭐ Featured Projects
 
-### Network Traffic Analysis
-
-[Repository](https://github.com/anishasenthil01/Network-Traffic-Analysis)
-
-Practical network packet analysis, protocol investigation, and traffic observations.
-
-### Digital Forensics Lab
-
-[Repository](https://github.com/anishasenthil01/Digital-Forensics)
-
-Hands-on digital forensics exercises covering file identification, metadata, and file analysis.
-
-### Linux System Monitor
-
-[Repository](https://github.com/anishasenthil01/linux-system-monitor)
-
-A Bash-based project for monitoring Linux processes and system activity.
-
-### Permission Lockdown
-
-[Repository](https://github.com/anishasenthil01/permission-lockdown)
-
-A Linux security project focused on file permissions and permission auditing.
-
-### OverTheWire Bandit
-
-[Repository](https://github.com/anishasenthil01/OverTheWire-Bandit)
-
-Linux-based CTF challenges with practical solutions and learning notes.
-
----
+| Project | Description | Repository |
+|---|---|---|
+| 🌐 **Network Traffic Analysis** | Practical packet analysis, network protocol investigation, and traffic analysis. | [View Repository](https://github.com/anishasenthil01/Network-Traffic-Analysis) |
+| 🔍 **Digital Forensics Lab** | Hands-on exercises in file identification, metadata analysis, and digital investigation. | [View Repository](https://github.com/anishasenthil01/Digital-Forensics) |
+| 🖥️ **Linux System Monitor** | Bash-based tool for monitoring Linux processes and system activity. | [View Repository](https://github.com/anishasenthil01/linux-system-monitor) |
+| 🔐 **Permission Lockdown** | Linux security project focused on file permissions and permission auditing. | [View Repository](https://github.com/anishasenthil01/permission-lockdown) |
+| 🎯 **OverTheWire Bandit** | Linux-based CTF challenges with practical solutions and technical writeups. | [View Repository](https://github.com/anishasenthil01/OverTheWire-Bandit) |
 
 ## 📖 Currently Learning
 
