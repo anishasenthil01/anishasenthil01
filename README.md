@@ -34,56 +34,12 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 
 A collection of my technical notes, practical exercises, projects, and security research.
 
-### 🌐 Networking
-
-- Networking Fundamentals
-- Network Protocols & Concepts
-- Networking Practical Labs
-- Packet Analysis & Investigation
-
-### 🔐 Cybersecurity
-
-- Security Fundamentals & Notes
-- Linux and Windows Security
-- SOC & Security Monitoring
-- Digital Forensics Practicals
-
-### 💻 Programming & Database
-
-- Python Programming
-- Bash Scripting
-- SQL Fundamentals
-- SQL Practical Exercises
-
-### 🎯 CTF & Security Research
-
-- CTF Challenge Writeups
-- Digital Forensics Challenges
-- OSINT Research
-- Cryptography Challenges
-- Vulnerability Research & Writeups
-
-### 🤖 AI & Innovation
-
-- AI in Cybersecurity
-- AI-powered Security Solutions
-- AI-related Problem Solving
-- Hackathon Projects
-- Security Automation
-
-### 🏆 Achievements
-
-- Certifications
-- Technical Training
-- Hackathon Participation
-- Competition Achievements
-
-### 🌍 Real-World Problem Solving
-
-- Problem Identification
-- Technical Investigation
-- Solution Development
-- Testing & Documentation
+| Category | Topics | Repository Link |
+|---|---|---|
+| 🌐 **Networking** | Fundamentals · Protocols · Practical Labs · Packet Analysis | [Network Traffic Analysis](https://github.com/anishasenthil01/Network-Traffic-Analysis) |
+| 🔐 **Cybersecurity** | Security Fundamentals · Linux & Windows Security · SOC Monitoring · Digital Forensics | [Digital Forensics](https://github.com/anishasenthil01/Digital-Forensics) |
+| 💻 **Programming & Database** | Python · Bash Scripting · SQL Fundamentals · SQL Practicals | [Linux System Monitor](https://github.com/anishasenthil01/linux-system-monitor) |
+| 🎯 **CTF & Security Research** | CTF Writeups · OSINT · Cryptography · Vulnerability Research | [OverTheWire Bandit](https://github.com/anishasenthil01/OverTheWire-Bandit) |n
 
 ---
 
