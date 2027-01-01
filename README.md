@@ -36,7 +36,7 @@ A collection of my technical notes, practical exercises, projects, and security 
 
 | Category | Topics | Repository Link |
 |---|---|---|
-| 🌐 **Networking** | Fundamentals · Protocols · Practical Labs · Packet Analysis | [Network fundamentals](https://github.com/anishasenthil01/Network-Fundamentals)) |
+| 🌐 **Networking** | Fundamentals · Protocols · Practical Labs · Packet Analysis | [Network fundamentals](https://github.com/anishasenthil01/Network-Fundamentals) |
 | 🔐 **Cybersecurity** | Security Fundamentals · Linux & Windows Security · SOC Monitoring · Digital Forensics | [Digital Forensics](https://github.com/anishasenthil01/Digital-Forensics) |
 | 💻 **Programming & Database** | Python · Bash Scripting · SQL Fundamentals · SQL Practicals | [Linux System Monitor](https://github.com/anishasenthil01/linux-system-monitor) |
 | 🎯 **CTF & Security Research** | CTF Writeups · OSINT · Cryptography · Vulnerability Research | [OverTheWire Bandit](https://github.com/anishasenthil01/OverTheWire-Bandit) |n
