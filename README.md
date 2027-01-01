@@ -23,16 +23,7 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 ## 📊 GitHub Language Distribution
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishasenthil01&layout=donut&theme=tokyonight&hide_border=true" width="350" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <i>Code • Learn • Build • Improve</i>
-</p>
-## 🛠️ Skills & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishasenthil01&layout=compact" alt="Top Languages" width="400"/>
 </p>
 
 **Security Tools:** Wireshark · Nmap · Wazuh
