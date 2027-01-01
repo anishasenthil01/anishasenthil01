@@ -19,15 +19,11 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 🎯 **Focus:** Cybersecurity | SOC | AI Security | Security Engineering
 
 ---
-## 📈 GitHub Contributions
+## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/40916c/anishasenthil01" alt="Anisha's GitHub Contribution Graph" width="100%"/>
-</p>
+\<p align="center">   \<a href="[https://github.com/anishasenthil01](https://github.com/anishasenthil01)">     \<img src="[https://ghchart.rshah.org/7B61FF/anishasenthil01](https://ghchart.rshah.org/7B61FF/anishasenthil01)" alt="GitHub Contribution Graph" width="100%"/>   \</a> \</p>
 
-<p align="center">
-  <i>Consistently learning, building, and contributing.</i>
-</p>
+\<p align="center">   \<i>Every contribution represents a step forward in learning and building.\</i> \</p>
 
 ## 🛠️ Skills & Tools
 
