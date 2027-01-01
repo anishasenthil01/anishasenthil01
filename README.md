@@ -20,16 +20,15 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 
 ---
 
-## 📊 GitHub Language Distribution
+## 🛠️ Skills & Tools
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishasenthil01&layout=compact" alt="Top Languages" width="400"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode" alt="Skills and Tools" />
 </p>
 
 **Security Tools:** Wireshark · Nmap · Wazuh
 
 **Core Concepts:** TCP/IP · HTTP · ICMP · OSI Model · Linux Security · Log Analysis
----
 
 ## 📂 My Cybersecurity Portfolio
 
