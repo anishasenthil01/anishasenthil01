@@ -21,11 +21,10 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 ---
 ## 📊 GitHub Activity
 
-\<p align="center">   \<a href="[https://github.com/anishasenthil01](https://github.com/anishasenthil01)">     \<img src="[https://ghchart.rshah.org/7B61FF/anishasenthil01](https://ghchart.rshah.org/7B61FF/anishasenthil01)" alt="GitHub Contribution Graph" width="100%"/>   \</a> \</p>
-
-\<p align="center">   \<i>Every contribution represents a step forward in learning and building.\</i> \</p>
-
-## 🛠️ Skills & Tools
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anishasenthil01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishasenthil01&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages"/>
+</p>
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github,vscode" />
