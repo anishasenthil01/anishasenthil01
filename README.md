@@ -13,7 +13,9 @@ I enjoy learning through hands-on labs, security research, CTF challenges, and r
 My focus is on developing strong foundations in **SOC Operations, Network Security, Digital Forensics, and AI Security**.
 
 📍 **Location:** Tiruppur, Tamil Nadu, India
+
 🎓 **Institution:** Rathinam Technical Campus
+
 🎯 **Focus:** Cybersecurity | SOC | AI Security | Security Engineering
 
 ---
