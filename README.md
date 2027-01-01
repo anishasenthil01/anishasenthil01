@@ -29,11 +29,6 @@ My focus is on developing strong foundations in **SOC Operations, Network Securi
 **Core Concepts:** TCP/IP · HTTP · ICMP · OSI Model · Linux Security · Log Analysis
 
 ---
-🌈 Learning Distribution
-
-<p align="center">
-  <img src="https://quickchart.io/chart?width=500&height=300&c={type:'pie',data:{labels:['Networking','Digital%20Forensics','CTF','AI%20Security','Projects','Cybersecurity'],datasets:[{data:[20,25,15,10,20,10],backgroundColor:['%233B82F6','%238B5CF6','%23F59E0B','%2310B981','%23EC4899','%236B7280']}]},options:{plugins:{legend:{position:'bottom'}}}}" width="500" alt="Weekly learning distribution pie chart"/>
-</p>
 
 ## 📂 My Cybersecurity Portfolio
 
