@@ -63,6 +63,11 @@ A collection of my technical notes, practical exercises, projects, and security 
 - AI & LLM Security
 - Vulnerability Analysis
 
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anishasenthil01&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
 ---
 
 ## 🤝 Connect With Me
