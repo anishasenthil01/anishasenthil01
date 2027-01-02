@@ -2,6 +2,9 @@
 
 ### Cybersecurity Student | SOC Analyst | AI Security
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=I+AM+A+CYBERSECURITY+STUDENT;Aspiring+SOC+Analyst;Exploring+AI+Security;Learning+%7C+Practicing+%7C+Building" alt="Typing SVG"/>
+</p>
 ---
 
 ## 🚀 About Me
